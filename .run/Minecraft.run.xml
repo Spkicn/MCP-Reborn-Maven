@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Minecraft" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="mcp.client.Start" />
+    <module name="mcp-reborn" />
+    <option name="VM_PARAMETERS" value="-XX:StackShadowPages=32 --enable-native-access=ALL-UNNAMED" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

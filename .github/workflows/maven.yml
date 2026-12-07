@@ -4,7 +4,6 @@ on: [push]
 
 jobs:
   build:
-
     runs-on: ubuntu-latest
 
     steps:
@@ -14,7 +13,8 @@ jobs:
       with:
         distribution: 'temurin'
         java-version: 25
-    - name: Setup
-      run: chmod +x gradlew && ./gradlew setup
-    - name: Build with Gradle
-      run: chmod +x gradlew && ./gradlew build
+        cache: 'maven'
+    - name: Setup MCP Workspace
+      run: mvn validate -Psetup
+    - name: Build with Maven
+      run: mvn package
